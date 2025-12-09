@@ -1,7 +1,8 @@
 import subprocess
 
 def run_command(command):
-    """执行系统命令并打印输出"""
+    """执行系统命令
+    一个通用的“执行系统命令并打印输出”的小工具，带超时时间"""
     try:
         # capture_output=True 捕获输出，text=True 返回字符串而非字节
         result = subprocess.run(command, shell=True, capture_output=True, text=True, timeout=30)
